@@ -1,3 +1,18 @@
+<a name="overview"></a>
+<img src=".github/project-guide.svg" width="100%" alt="UI Components · Web components · HTML · CSS · JavaScript">
+
+<p align="center"><a href="https://github.com/withaarzoo/Hacktoberfest2025"><strong>Upstream ↗</strong></a> &nbsp; ✦ &nbsp; <a href="CONTRIBUTING.md"><strong>Contributing</strong></a></p>
+
+**UI Components** · The gallery loads contributor cards in batches and filters the collection. Individual component demos have their own entry pages.
+
+| Explore | What to look for |
+| :--- | :--- |
+| [`main.js`](js/main.js) | Find the observer and filtering logic. |
+| [`index.html`](projects/Naviagations/hamburger_menu/index.html) | Open a mobile navigation example. |
+| [`contributors.json`](contributors.json) | Review the contributor data. |
+
+---
+
 # Hacktoberfest 2025 - UI Component Showcase
 
 ![Hacktoberfest 2025](https://img.shields.io/badge/Hacktoberfest-2025-orange.svg)
